@@ -1,0 +1,195 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+}
+
+
+/* Estrutura principal */
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Cabeçalho */
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    padding: 20px;
+
+    background-color: #2a57b9;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* Conteúdo das páginas */
+
+main {
+    flex: 1;
+    padding: 30px 20px;
+}
+
+h1,
+h2 {
+    text-align: center;
+}
+
+
+/* Página da lista */
+
+.pagina-lista {
+    width: 100%;
+}
+
+.form-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.form-lista input {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 16px;
+}
+
+.form-lista button {
+    width: 100%;
+}
+
+button {
+    padding: 12px 15px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #2a57b9;
+    color: white;
+
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1e4290;
+}
+
+
+/* Lista de usuários */
+
+.lista {
+    display: grid;
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.usuario {
+    padding: 20px;
+
+    background-color: white;
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    transition: transform 0.2s;
+}
+
+.usuario:hover {
+    transform: translateY(-3px);
+}
+
+.usuario h3 {
+    margin-top: 0;
+}
+
+
+/* Rodapé */
+
+footer {
+    padding: 20px;
+
+    background-color: #2a57b9;
+    color: white;
+
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* Desktop */
+
+@media (min-width: 768px) {
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .lista {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Telas amplas */
+
+@media (min-width: 1200px) {
+
+    .lista {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}

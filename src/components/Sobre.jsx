@@ -1,0 +1,9 @@
+function Sobre() {
+    return (
+        <main>
+            <h1>Sobre o projeto</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus repudiandae magni dolor delectus ab libero, fugiat temporibus fuga illo at optio eveniet cupiditate impedit possimus, dolorem non, odit similique alias illum? Fugiat deleniti non labore dolorem nesciunt ratione nemo veritatis doloremque velit dolores rerum, illum dignissimos odit. Possimus distinctio sit aliquid architecto enim molestias blanditiis quas nam, itaque quo repellendus. Neque, ab, odio reiciendis labore eius voluptate quasi itaque velit voluptatem beatae facilis. Mollitia aut exercitationem, odio totam repellat nulla tempore pariatur ab ipsam facilis dicta voluptate labore minima minus ratione aliquam odit eaque voluptatem? Ex laboriosam incidunt tenetur in perspiciatis asperiores aperiam at iste consequuntur culpa, beatae eos doloremque aliquam? Delectus, quisquam itaque. Sit temporibus, consectetur in odio perferendis nemo enim repudiandae blanditiis ipsum aliquid eos a quam quos aut iure iusto beatae tempore doloribus possimus omnis tempora adipisci sed? Omnis obcaecati at perferendis dolorum officia inventore iure ad sed! Fugit sit delectus, laborum nesciunt vel itaque est? Blanditiis facere obcaecati totam mollitia nulla ea distinctio fuga inventore, odit, ducimus consectetur magnam quis sit laboriosam! Debitis tempora commodi obcaecati sint, autem blanditiis suscipit vero facilis neque officiis, earum minus odit natus iste explicabo nulla eos rerum nesciunt dolorum perferendis.</p>
+        </main>
+    );
+}
+export default Sobre;
